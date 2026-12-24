@@ -46,7 +46,7 @@
     "eslint-plugin-prettier": "^5.5.7",
     "framer-motion": "^15.0.3",
     "hugeicons-react": "^0.4.0",
-    "lru-cache": "^11.6.2",
+    "lru-cache": "^11.6.3",
     "lucide-react": "^1.94.0",
     "minisearch": "^7.2.0",
     "nanostores": "^1.5.5",
