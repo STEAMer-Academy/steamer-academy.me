@@ -46,7 +46,7 @@
     "eslint-plugin-prettier": "^5.5.7",
     "framer-motion": "^15.0.3",
     "hugeicons-react": "^0.4.0",
-    "lru-cache": "^11.6.3",
+    "lru-cache": "^11.6.4",
     "lucide-react": "^1.94.0",
     "minisearch": "^7.2.0",
     "nanostores": "^1.5.5",
@@ -71,7 +71,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
@@ -83,7 +83,7 @@
     "tailwindcss": "^4.3.5",
     "turbo": "^2.11.17",
     "typescript": "npm:typescript-native-bridge@6.0.3-bridge.20.tsgo.7.0.2",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "overrides": {
     "browserslist": "^4.28.7",
